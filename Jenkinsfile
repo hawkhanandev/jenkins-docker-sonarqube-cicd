@@ -19,7 +19,7 @@ pipeline {
                 dir('application') {
                     git(
                         branch: 'main',
-                        url: 'https://github.com/hawkhanandev/Ansible-Roles-Docker-Multi-Stage-Builds'
+                        url: 'https://github.com/hawkhanandev/terraform-ansible-aws-deployment'
                     )
                 }
             }
@@ -30,7 +30,7 @@ pipeline {
                 dir('deployment') {
                     git(
                         branch: 'main',
-                        url: 'https://github.com/hawkhanandev/jenkins-cicd-sonarqube-pipeline'
+                        url: 'https://github.com/hawkhanandev/jenkins-docker-sonarqube-cicd'
                     )
                 }
             }

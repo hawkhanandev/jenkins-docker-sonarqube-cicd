@@ -1,0 +1,7 @@
+# Jenkins CLI and other downloaded binaries
+*.jar
+
+# Secrets
+*.pem
+*.key
+.env
